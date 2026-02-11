@@ -1,0 +1,46 @@
+{
+  "ClamAVRoot":       "C:\\Program Files\\ClamAV",
+  "ScriptsDir":       "C:\\Program Files\\ClamAV\\scripts",
+  "ModulesDir":       "C:\\Program Files\\ClamAV\\modules",
+  "LogsDir":          "C:\\Program Files\\ClamAV\\logs",
+  "DatabaseDir":      "C:\\Program Files\\ClamAV\\database",
+  "QuarantineDir":    "C:\\Program Files\\ClamAV\\quarantine",
+  "BackupDir":        "C:\\Program Files\\ClamAV\\logs\\removal_backups",
+  "ConfigDir":        "C:\\Program Files\\ClamAV\\config",
+  "ReportsDir":       "C:\\Program Files\\ClamAV\\reports",
+
+  "QuickScanPaths": [
+    "%USERPROFILE%\\Downloads",
+    "%USERPROFILE%\\Desktop",
+    "%USERPROFILE%\\Documents",
+    "%TEMP%"
+  ],
+
+  "FullScanExcludeDirs": [
+    "C:\\Windows\\System32",
+    "C:\\Windows\\SysWOW64",
+    "C:\\ProgramData\\Microsoft\\Windows Defender"
+  ],
+
+  "ScanMaxFileSizeMB":  100,
+  "ScanMaxScanSizeMB":  100,
+
+  "SignatureUpdateIntervalHours": 4,
+  "LogRetentionDays":             30,
+  "QuarantineAlertThreshold":     20,
+
+  "DailyScanTime":    "09:00",
+  "WeeklyScanDay":    "Sunday",
+  "WeeklyScanTime":   "02:00",
+  "MaintenanceDay":   "Monday",
+  "MaintenanceTime":  "03:00",
+
+  "VirusTotalApiKeyFile": "C:\\Program Files\\ClamAV\\config\\vt_config.txt",
+  "VirusTotalMinEngines":  3,
+
+  "Notifications": {
+    "Toast":   true,
+    "Desktop": true,
+    "Sound":   true
+  }
+}
