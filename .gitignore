@@ -11,6 +11,8 @@ temp/
 # Configuration files with sensitive data
 vt_config.txt
 config/vt_config.txt
+slack_webhook.txt
+config/slack_webhook.txt
 
 # Quarantine and backup directories
 quarantine/
